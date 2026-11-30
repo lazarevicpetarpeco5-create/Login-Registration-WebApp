@@ -1,5 +1,12 @@
-WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
+var Builder = WebApplication.CreateBuilder(args);
 
-WebApplication app = builder.Build();
+var App = Builder.Build();
 
-app.Run();
+
+
+
+/// Endp0ints
+App.MapGet("/hello", () => "Hello!");
+///
+
+App.Run();
